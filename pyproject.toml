@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dprime-detectability"
+version = "0.1.0"
+description = "D-prime detectability analysis for acoustic signals"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "Acoustics Code Salford"}
+]
+keywords = ["audio", "acoustics", "detectability", "d-prime"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Multimedia :: Sound/Audio",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "seaborn",
+    "pandas",
+    "scipy",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "black",
+    "flake8",
+]
+
+[project.urls]
+Homepage = "https://github.com/acoustics-code-salford/dprime_detectability"
+Repository = "https://github.com/acoustics-code-salford/dprime_detectability.git"
+Issues = "https://github.com/acoustics-code-salford/dprime_detectability/issues"
+
+[tool.setuptools]
+py-modules = [
+    "dprime_detectability",
+    "PyOctaveBand",
+    "athens_detectability_calc",
+    "run_lab_data",
+    "run_field_data",
+    "calc_avg_masker",
+]
+
+[tool.setuptools.package-dir]
+"" = "dprime-detectability"
